@@ -1,0 +1,7 @@
+{
+  "name": "Unity.MCP.Editor",
+  "rootNamespace": "Unity.MCP.Editor",
+  "references": ["Unity.Newtonsoft.Json"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
